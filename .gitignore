@@ -1,0 +1,24 @@
+# Java / Maven
+**/target/
+**/.classpath
+**/.project
+**/.settings/
+*.log
+
+# Node / Vite
+**/node_modules/
+**/dist/
+**/dist-ssr/
+npm-debug.log*
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
